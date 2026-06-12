@@ -1,0 +1,65 @@
+{
+    "name": "oc/world-countries-laravel",
+    "type": "library",
+    "description": "Laravel integration for oc/world-countries — service provider, facade, validation rules, and collection helpers",
+    "keywords": [
+        "laravel",
+        "countries",
+        "regions",
+        "iso-3166",
+        "world-countries",
+        "validation"
+    ],
+    "homepage": "https://octacrafts.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "OctaCrafts",
+            "homepage": "https://octacrafts.com",
+            "role": "Organization"
+        },
+        {
+            "name": "Wasif Naeem",
+            "homepage": "https://github.com/Wasif-Naeem",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "oc/world-countries": "^1.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Oc\\LaravelWorldCountries\\": "src/"
+        },
+        "files": [
+            "src/Support/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Oc\\LaravelWorldCountries\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Oc\\LaravelWorldCountries\\LaravelWorldCountriesServiceProvider"
+            ],
+            "aliases": {
+                "WorldCountries": "Oc\\LaravelWorldCountries\\Facades\\WorldCountries"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
